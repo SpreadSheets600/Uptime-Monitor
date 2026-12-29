@@ -3,11 +3,11 @@ repo: Uptime-Monitor
 
 sites:
   - name: Portfolio ( Personal Website )
-    url: https://spreadsheets600.buzz/
+    url: https://spreadsheets600.xyz/
   - name: Portfolio API ( Personal Stats )
-    url: https://api.spreadsheets600.buzz/
+    url: https://api.spreadsheets600.xyz/
   - name: Portfolio Blogs ( Blogs Website )
-    url: https://blogs.spreadsheets600.buzz/
+    url: https://spreadsheets600.xyz/blog
   - name: Frontpage Generator
     url: https://frontpage-generator.pages.dev/
   - name: Frontpage Generator API
